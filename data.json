@@ -143,7 +143,7 @@
         "usedFor": {
           "earfcns": [1733]
         },
-        "details": "20+5 MHz split as separate 4G LTE carriers"
+        "details": "20 MHz for LTE, with 5 MHz used only rarely. It used to be configured as separate 20 MHz + 5 MHz 4G LTE carriers almost everywhere, but the 5 MHz carrier is now generally disabled."
       },
       {
         "type": "bite",
@@ -157,7 +157,7 @@
         "usedFor": {
           "earfcns": [1850]
         },
-        "details": "20+5 MHz split as separate 4G LTE carriers"
+        "details": "20 MHz for LTE, with 5 MHz used only rarely. It used to be configured as separate 20 MHz + 5 MHz 4G LTE carriers almost everywhere, but the 5 MHz carrier is now generally disabled"
       }
     ],
     "simplified": [
