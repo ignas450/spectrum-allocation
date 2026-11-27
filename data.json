@@ -491,9 +491,10 @@
         "uplinkEndFrequency": 713,
         "validUntil": "2042-10-31",
         "usedFor": {
-          "earfcns": [9260]
+          "earfcns": [9260],
+          "nrarfcns": [152690]
         },
-        "details": "Reframed from EARFCN 9435 to 9260 on 2026-08-24 around 1 AM nationwide. Started from west of Lithuania"
+        "details": "Reframed from EARFCN 9435 to 9260 on 2026-08-24 around 1 AM nationwide. Started from west of Lithuania\nn28/b28 DSS started getting enabled 2026 Q4"
       },
       {
         "type": "telia",
