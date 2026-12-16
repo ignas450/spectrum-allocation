@@ -34,7 +34,7 @@
           "earfcns": [300],
           "nrarfcns": [427250]
         },
-        "details": "Mostly used for 4G LTE, some sites run 5G"
+        "details": "Mostly 5G/LTE DSS, with occasional pure 5G. The n1 band rollout started in Vilnius as of December 2026."
       },
       {
         "type": "tele2",
@@ -49,7 +49,7 @@
           "earfcns": [500],
           "nrarfcns": [432030]
         },
-        "details": "Mostly used for 4G LTE, some sites run 5G (mostly near highways)"
+        "details": "Pure 5G in rural areas without n78."
       }
     ]
   },
