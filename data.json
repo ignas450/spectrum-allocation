@@ -595,7 +595,7 @@
         "usedFor": {
           "earfcns": [37900]
         },
-        "details": "Rarely used for LTE\nSpectrum block acquired after the acquisition of Mezon"
+        "details": "VERY Rarely used for LTE\nSpectrum block acquired after the acquisition of Mezon"
       },
       {
         "type": "bite",
@@ -607,7 +607,7 @@
         "usedFor": {
           "earfcns": [38098]
         },
-        "details": "Rarely used for LTE\nSpectrum block acquired after the acquisition of Mezon"
+        "details": "VERY Rarely used for LTE\nSpectrum block acquired after the acquisition of Mezon"
       },
       {
         "type": "bite",
@@ -674,8 +674,8 @@
         "type": "bite",
         "owner": "Bite",
         "ownerLong": "UAB Bite Lietuva",
-        "startFrequency": 3500,
-        "endFrequency": 3600,
+        "startFrequency": 3600,
+        "endFrequency": 3700,
         "validUntil": "2042-09-26",
         "usedFor": {
           "nrarfcns": [640704]
